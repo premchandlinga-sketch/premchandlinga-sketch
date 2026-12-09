@@ -1,7 +1,12 @@
-# Hi there, I'm Linga Premchand 👋
-**AI / ML Engineer**
+<h1 align="center">Hi there, I'm Linga Premchand 👋</h1>
 
-[LinkedIn](https://www.linkedin.com/in/premchandlinga) · [Email](mailto:premchandlinga@gmail.com) · [GitHub](https://github.com/premchandlinga-sketch) · [Certificates](https://drive.google.com/drive/folders/1di4O6758SxbDdb24KJsp3JGux3CPv-mv)
+<p align="center"><b>AI / ML Engineer</b></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/premchandlinga"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://drive.google.com/drive/folders/1di4O6758SxbDdb24KJsp3JGux3CPv-mv"><img src="https://img.shields.io/badge/Certificates-0D1117?style=for-the-badge&logo=googledrive&logoColor=white" alt="Certificates"/></a>
+  <a href="mailto:premchandlinga@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ## About Me
 
@@ -80,4 +85,6 @@ AI/ML Engineer with strong foundations in machine learning, deep learning, Gener
 
 ## Certifications
 
-Python Certification · SQL Certification · Power BI Certification ([View Certificates](https://drive.google.com/drive/folders/1di4O6758SxbDdb24KJsp3JGux3CPv-mv))
+Python Certification · SQL Certification · Power BI Certification
+
+<a href="https://drive.google.com/drive/folders/1di4O6758SxbDdb24KJsp3JGux3CPv-mv"><img src="https://img.shields.io/badge/View%20Certificates-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="View Certificates"/></a>
